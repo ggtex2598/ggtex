@@ -1,0 +1,300 @@
+/* CONFIGURACIÓN GENERAL */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #242424;
+  background: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+  min-height: 85px;
+  padding: 20px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #202020;
+  color: white;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.navegacion {
+  display: flex;
+  gap: 30px;
+}
+
+.navegacion a {
+  font-size: 14px;
+  transition: opacity 0.3s;
+}
+
+.navegacion a:hover {
+  opacity: 0.6;
+}
+
+/* PORTADA */
+
+.portada {
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  padding: 60px 10%;
+  color: white;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0,0,0,0.72),
+      rgba(0,0,0,0.15)
+    ),
+    url("../img/portada-telas.jpg") center/cover;
+}
+
+.portada-contenido {
+  max-width: 550px;
+}
+
+.subtitulo {
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.portada h1 {
+  font-size: clamp(38px, 6vw, 64px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.portada p {
+  margin-bottom: 25px;
+}
+
+.boton {
+  display: inline-block;
+  background: white;
+  color: #222;
+  padding: 13px 25px;
+  font-size: 13px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.boton:hover {
+  background: #c8b9a6;
+}
+
+/* CATÁLOGO */
+
+.catalogo {
+  padding: 70px 7%;
+}
+
+.catalogo-titulo {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.catalogo-titulo h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.catalogo-titulo p {
+  color: #777;
+}
+
+/* CATEGORÍAS */
+
+.categorias {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 55px;
+}
+
+.categorias a {
+  padding: 10px 20px;
+  border: 1px solid #ddd;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.categorias a:hover {
+  background: #222;
+  color: white;
+}
+
+/* GRUPOS DE PRODUCTOS */
+
+.grupo-productos {
+  margin-bottom: 65px;
+  scroll-margin-top: 25px;
+}
+
+.grupo-productos h3 {
+  font-size: 23px;
+  margin-bottom: 25px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 12px;
+}
+
+/* GRILLA */
+
+.grilla-productos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+/* TARJETAS */
+
+.producto {
+  border: 1px solid #eee;
+  background: white;
+  transition: transform 0.3s, box-shadow 0.3s;
+  overflow: hidden;
+}
+
+.producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.09);
+}
+
+.producto img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  background: #eee;
+}
+
+.producto-info {
+  padding: 20px;
+}
+
+.producto-categoria {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #999;
+}
+
+.producto-info h4 {
+  font-size: 18px;
+  margin: 8px 0;
+}
+
+.producto-info p {
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+/* BOTÓN DE CONSULTA */
+
+.boton-consulta {
+  display: inline-block;
+  border: 1px solid #222;
+  padding: 10px 17px;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.boton-consulta:hover {
+  background: #222;
+  color: white;
+}
+
+/* PIE DE PÁGINA */
+
+.pie {
+  background: #202020;
+  color: white;
+  padding: 55px 7%;
+  text-align: center;
+}
+
+.pie h2 {
+  font-size: 30px;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.pie p {
+  color: #ccc;
+  margin-bottom: 10px;
+}
+
+.pie a {
+  display: inline-block;
+  margin: 15px 0;
+  padding: 12px 22px;
+  border: 1px solid white;
+}
+
+.copyright {
+  font-size: 11px;
+  margin-top: 30px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .grilla-productos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .encabezado {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .navegacion {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .portada {
+    min-height: 320px;
+    padding: 45px 7%;
+  }
+
+  .catalogo {
+    padding: 45px 5%;
+  }
+
+  .grilla-productos {
+    grid-template-columns: 1fr;
+  }
+
+  .producto img {
+    height: 260px;
+  }
+}
