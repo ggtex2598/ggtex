@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conocé el catálogo de telas GGTEX. Variedad de tejidos, colores y materiales. Consultas comerciales por WhatsApp.">
+  <meta name="theme-color" content="#202020">
+  <title>Catálogo de Telas | GGTEX</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <a class="salto-contenido" href="#catalogo">Saltar al catálogo</a>
+
+  <header class="encabezado">
+    <a href="index.html" class="logo" aria-label="GGTEX, inicio">GGTEX</a>
+    <nav class="navegacion" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="#catalogo" aria-current="page">Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="portada" aria-labelledby="titulo-portada">
+    <div class="portada-contenido">
+      <p class="subtitulo">UNIVERSO TEXTIL</p>
+      <h1 id="titulo-portada">Catálogo de telas</h1>
+      <p>Descubrí nuestra variedad de tejidos, materiales y colores.</p>
+      <a href="#catalogo" class="boton">Ver productos</a>
+    </div>
+  </section>
+
+  <main id="catalogo" class="catalogo">
+    <div class="catalogo-titulo">
+      <p class="subtitulo">GGTEX</p>
+      <h2>Nuestros productos</h2>
+      <p>Explorá nuestro catálogo y encontrá la tela que estás buscando.</p>
+    </div>
+
+    <section class="filtros" aria-label="Buscar y filtrar productos">
+      <div class="buscador">
+        <label for="busqueda">Buscar productos</label>
+        <input type="search" id="busqueda"
+          placeholder="Ej.: satén, algodón, lycra..."
+          autocomplete="off">
+      </div>
+
+      <div class="filtro-grupo">
+        <label for="filtroCategoria">Categoría</label>
+        <select id="filtroCategoria">
+          <option value="todas">Todas las categorías</option>
+          <option value="saten">Satén</option>
+          <option value="algodon">Algodón</option>
+          <option value="gabardina">Gabardina</option>
+          <option value="terciopelo">Terciopelo</option>
+          <option value="lycra">Lycra</option>
+        </select>
+      </div>
+
+      <div class="filtro-grupo">
+        <label for="filtroColor">Color</label>
+        <select id="filtroColor">
+          <option value="todos">Todos los colores</option>
+          <option value="negro">Negro</option>
+          <option value="blanco">Blanco</option>
+          <option value="rojo">Rojo</option>
+          <option value="azul">Azul</option>
+          <option value="verde">Verde</option>
+          <option value="beige">Beige</option>
+        </select>
+      </div>
+
+      <div class="filtro-grupo">
+        <label for="filtroUso">Uso</label>
+        <select id="filtroUso">
+          <option value="todos">Todos los usos</option>
+          <option value="indumentaria">Indumentaria</option>
+          <option value="decoracion">Decoración</option>
+          <option value="tapiceria">Tapicería</option>
+          <option value="fiesta">Fiesta</option>
+        </select>
+      </div>
+
+      <button type="button" id="limpiarFiltros" class="boton-limpiar">
+        Limpiar filtros
+      </button>
+    </section>
+
+    <div class="resultados" aria-live="polite">
+      <p id="contador">6 productos disponibles</p>
+    </div>
+
+    <section class="grilla-productos" id="grillaProductos" aria-label="Productos">
+      <article class="producto"
+        data-nombre="Satén negro"
+        data-categoria="saten"
+        data-color="negro"
+        data-uso="indumentaria fiesta">
+        <img src="img/productos/tela-01.jpg" alt="Tela satén negro" loading="lazy">
+        <div class="producto-info">
+          <span class="producto-categoria">Saten</span>
+          <h3>Satén negro</h3>
+          <p>Tela de acabado brillante, ideal para prendas y confección.</p>
+          <a href="https://api.whatsapp.com/message/ZOXIGGWK6AEWE1?autoload=1&app_absent=0" class="boton-consulta" target="_blank" rel="noopener noreferrer"
+             aria-label="Consultar Satén negro por WhatsApp Business">Consultar producto</a>
+        </div>
+      </article>
+      <article class="producto"
+        data-nombre="Algodón blanco"
+        data-categoria="algodon"
+        data-color="blanco"
+        data-uso="indumentaria decoracion">
+        <img src="img/productos/tela-02.jpg" alt="Tela algodón blanco" loading="lazy">
+        <div class="producto-info">
+          <span class="producto-categoria">Algodon</span>
+          <h3>Algodón blanco</h3>
+          <p>Tejido versátil para indumentaria y diferentes aplicaciones.</p>
+          <a href="https://api.whatsapp.com/message/ZOXIGGWK6AEWE1?autoload=1&app_absent=0" class="boton-consulta" target="_blank" rel="noopener noreferrer"
+             aria-label="Consultar Algodón blanco por WhatsApp Business">Consultar producto</a>
+        </div>
+      </article>
+      <article class="producto"
+        data-nombre="Terciopelo rojo"
+        data-categoria="terciopelo"
+        data-color="rojo"
+        data-uso="decoracion fiesta">
+        <img src="img/productos/tela-03.jpg" alt="Tela terciopelo rojo" loading="lazy">
+        <div class="producto-info">
+          <span class="producto-categoria">Terciopelo</span>
+          <h3>Terciopelo rojo</h3>
+          <p>Textura suave y aspecto elegante para decoración y vestuario.</p>
+          <a href="https://api.whatsapp.com/message/ZOXIGGWK6AEWE1?autoload=1&app_absent=0" class="boton-consulta" target="_blank" rel="noopener noreferrer"
+             aria-label="Consultar Terciopelo rojo por WhatsApp Business">Consultar producto</a>
+        </div>
+      </article>
+      <article class="producto"
+        data-nombre="Gabardina beige"
+        data-categoria="gabardina"
+        data-color="beige"
+        data-uso="indumentaria">
+        <img src="img/productos/tela-04.jpg" alt="Tela gabardina beige" loading="lazy">
+        <div class="producto-info">
+          <span class="producto-categoria">Gabardina</span>
+          <h3>Gabardina beige</h3>
+          <p>Tejido resistente para prendas y confección.</p>
+          <a href="https://api.whatsapp.com/message/ZOXIGGWK6AEWE1?autoload=1&app_absent=0" class="boton-consulta" target="_blank" rel="noopener noreferrer"
+             aria-label="Consultar Gabardina beige por WhatsApp Business">Consultar producto</a>
+        </div>
+      </article>
+      <article class="producto"
+        data-nombre="Lycra azul"
+        data-categoria="lycra"
+        data-color="azul"
+        data-uso="indumentaria">
+        <img src="img/productos/tela-05.jpg" alt="Tela lycra azul" loading="lazy">
+        <div class="producto-info">
+          <span class="producto-categoria">Lycra</span>
+          <h3>Lycra azul</h3>
+          <p>Tejido flexible y adaptable, ideal para prendas deportivas.</p>
+          <a href="https://api.whatsapp.com/message/ZOXIGGWK6AEWE1?autoload=1&app_absent=0" class="boton-consulta" target="_blank" rel="noopener noreferrer"
+             aria-label="Consultar Lycra azul por WhatsApp Business">Consultar producto</a>
+        </div>
+      </article>
+      <article class="producto"
+        data-nombre="Satén verde"
+        data-categoria="saten"
+        data-color="verde"
+        data-uso="fiesta indumentaria">
+        <img src="img/productos/tela-06.jpg" alt="Tela satén verde" loading="lazy">
+        <div class="producto-info">
+          <span class="producto-categoria">Saten</span>
+          <h3>Satén verde</h3>
+          <p>Tela de brillo suave para indumentaria y ocasiones especiales.</p>
+          <a href="https://api.whatsapp.com/message/ZOXIGGWK6AEWE1?autoload=1&app_absent=0" class="boton-consulta" target="_blank" rel="noopener noreferrer"
+             aria-label="Consultar Satén verde por WhatsApp Business">Consultar producto</a>
+        </div>
+      </article>
+    </section>
+
+    <div id="sinResultados" class="sin-resultados" hidden>
+      <h3>No encontramos productos</h3>
+      <p>Probá modificar la búsqueda o los filtros.</p>
+    </div>
+  </main>
+
+  <footer id="contacto" class="pie">
+    <div class="contacto-contenedor">
+      <div class="contacto-titulo">
+        <p class="subtitulo">ESTAMOS PARA AYUDARTE</p>
+        <h2>Contactanos</h2>
+        <p>Comunicate con nuestro equipo para consultar por productos, disponibilidad y pedidos.</p>
+      </div>
+
+      <div class="contacto-datos">
+        <section class="contacto-item">
+          <span class="contacto-icono" aria-hidden="true">◉</span>
+          <h3>WhatsApp Business</h3>
+          <p>Consultas y pedidos</p>
+          <a href="https://api.whatsapp.com/message/ZOXIGGWK6AEWE1?autoload=1&app_absent=0" target="_blank" rel="noopener noreferrer">
+            Escribinos por WhatsApp
+          </a>
+        </section>
+
+        <section class="contacto-item">
+          <span class="contacto-icono" aria-hidden="true">✉</span>
+          <h3>Correo electrónico</h3>
+          <p>Consultas comerciales</p>
+          <a href="mailto:ventas@ggtex.com.ar">ventas@ggtex.com.ar</a>
+        </section>
+
+        <section class="contacto-item">
+          <span class="contacto-icono" aria-hidden="true">⌖</span>
+          <h3>Ubicación</h3>
+          <p>Lavalle 2598, CABA</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Lavalle%202598%2C%20CABA"
+             target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+        </section>
+
+        <section class="contacto-item">
+          <span class="contacto-icono" aria-hidden="true">◷</span>
+          <h3>Horarios de atención</h3>
+          <p>Lunes a viernes</p>
+          <p>09:00 a 17:30 hs</p>
+          <p>Sábados: cerrado</p>
+        </section>
+      </div>
+
+      <div class="mapa-contenedor">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1091.5698581450695!2d-58.403831474699075!3d-34.60321441831091!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca92d40cc9db%3A0x1879b90eaacbdadd!2sLavalle%202598%2C%20C1052AAF%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1796672917665!5m2!1ses!2sar"
+          title="Mapa de ubicación de GGTEX en Lavalle 2598, CABA"
+          width="100%" height="350"
+          style="border:0"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <p>© 2026 GGTEX - Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a class="whatsapp-flotante" href="https://api.whatsapp.com/message/ZOXIGGWK6AEWE1?autoload=1&app_absent=0"
+     target="_blank" rel="noopener noreferrer"
+     aria-label="Contactar a GGTEX por WhatsApp Business">
+    WhatsApp
+  </a>
+
+  <script>
+    (() => {
+      const busqueda = document.getElementById("busqueda");
+      const filtroCategoria = document.getElementById("filtroCategoria");
+      const filtroColor = document.getElementById("filtroColor");
+      const filtroUso = document.getElementById("filtroUso");
+      const productos = [...document.querySelectorAll(".producto")];
+      const contador = document.getElementById("contador");
+      const sinResultados = document.getElementById("sinResultados");
+      const limpiar = document.getElementById("limpiarFiltros");
+
+      const normalizar = (texto) => texto
+        .toLocaleLowerCase("es")
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .trim();
+
+      function filtrarProductos() {
+        const texto = normalizar(busqueda.value);
+        const categoria = filtroCategoria.value;
+        const color = filtroColor.value;
+        const uso = filtroUso.value;
+        let cantidad = 0;
+
+        productos.forEach((producto) => {
+          const nombre = normalizar(producto.dataset.nombre || "");
+          const contenido = normalizar(producto.textContent);
+          const categoriaProducto = producto.dataset.categoria || "";
+          const colorProducto = producto.dataset.color || "";
+          const usosProducto = (producto.dataset.uso || "").split(/\s+/);
+
+          const coincideTexto = !texto || nombre.includes(texto) || contenido.includes(texto);
+          const coincideCategoria = categoria === "todas" || categoriaProducto === categoria;
+          const coincideColor = color === "todos" || colorProducto === color;
+          const coincideUso = uso === "todos" || usosProducto.includes(uso);
+          const mostrar = coincideTexto && coincideCategoria && coincideColor && coincideUso;
+
+          producto.hidden = !mostrar;
+          if (mostrar) cantidad++;
+        });
+
+        contador.textContent = `${cantidad} ${cantidad === 1 ? "producto encontrado" : "productos encontrados"}`;
+        sinResultados.hidden = cantidad !== 0;
+      }
+
+      busqueda.addEventListener("input", filtrarProductos);
+      filtroCategoria.addEventListener("change", filtrarProductos);
+      filtroColor.addEventListener("change", filtrarProductos);
+      filtroUso.addEventListener("change", filtrarProductos);
+
+      limpiar.addEventListener("click", () => {
+        busqueda.value = "";
+        filtroCategoria.value = "todas";
+        filtroColor.value = "todos";
+        filtroUso.value = "todos";
+        filtrarProductos();
+        busqueda.focus();
+      });
+
+      filtrarProductos();
+    })();
+  </script>
+</body>
+</html>
