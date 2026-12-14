@@ -589,7 +589,7 @@ select:focus-visible {
 }
 /*IMAGEN CENTRADA - COMO COMPRAR*/
 .imagen-como-comprar {
-  width: 100%;
+   width: 100%;
    display:flex;
    justify-content:center;
    align-items:center;
