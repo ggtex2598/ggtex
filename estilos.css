@@ -589,19 +589,19 @@ select:focus-visible {
 }
 /*IMAGEN CENTRADA - COMO COMPRAR*/
 .imagen-como-comprar {
-   display:block;
   width: 100%;
+   display:flex;
+   justify-content:center;
+   align-items:center;
+   margin:30px auto;
+   padding:0 20 px;
+}
+
+.imagen-como-comprar img {
+   display:block;
+   width: 100%;
    max-width:600px;
    height:auto;
    objetc-fit:contain;
    border-radius:8px;
-}
-
-.imagen-como-comprar img {
-  display: block;
-  width: 100%;
-  max-width: 850px;
-  height: auto;
-  object-fit: contain;
-  border-radius: 8px;
 }
