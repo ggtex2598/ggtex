@@ -126,7 +126,7 @@ select:focus-visible {
       rgba(17, 55, 79, .88),
       rgba(31, 90, 129, .40)
     ),
-    url("foto_de_entrada.jpg") center/cover no-repeat,
+    url("img/tienda-ggtex.jpg") center/cover no-repeat,
     var(--azul);
 }
 
