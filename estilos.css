@@ -587,3 +587,21 @@ select:focus-visible {
     animation-iteration-count: 1 !important;
   }
 }
+/*IMAGEN CENTRADA - COMO COMPRAR*/
+.imagen-como-comprar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.imagen-como-comprar img {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
