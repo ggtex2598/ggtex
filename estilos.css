@@ -594,7 +594,7 @@ select:focus-visible {
    justify-content:center;
    align-items:center;
    margin:30px auto;
-   padding:0 20 px;
+   padding:0 20px;
 }
 
 .imagen-como-comprar img {
@@ -602,6 +602,6 @@ select:focus-visible {
    width: 100%;
    max-width:600px;
    height:auto;
-   objetc-fit:contain;
+   object-fit:contain;
    border-radius:8px;
 }
