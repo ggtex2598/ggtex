@@ -114,18 +114,47 @@ select:focus-visible {
 
 /* PORTADA */
 .portada {
-  min-height: 390px;
+  position: relative;
+  min-height: 480px;
   display: flex;
   align-items: center;
   padding: 60px 10%;
   color: #fff;
   background:
-    linear-gradient(90deg, rgba(17, 55, 79, .88), rgba(31, 90, 129, .48)),
-    url("img/portada-telas.jpg") center/cover no-repeat,
+    linear-gradient(
+      90deg,
+      rgba(17, 55, 79, .88),
+      rgba(31, 90, 129, .40)
+    ),
+    url("img/tienda-ggtex.jpg") center/cover no-repeat,
     var(--azul);
 }
 
 .portada-contenido {
+  position: relative;
+  max-width: 650px;
+}
+
+.portada .subtitulo {
+  color: #fff;
+}
+
+.portada h1 {
+  color: #fff;
+  font-size: clamp(38px, 6vw, 64px);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.portada p:not(.subtitulo) {
+  max-width: 520px;
+  margin-bottom: 25px;
+  color: #fff;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/*.portada-contenido {
   max-width: 600px;
 }
 
@@ -151,7 +180,7 @@ select:focus-visible {
   max-width: 520px;
   margin-bottom: 25px;
   font-size: 17px;
-}
+}*/
 
 .boton {
   display: inline-block;
