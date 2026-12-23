@@ -86,14 +86,23 @@ select:focus-visible {
   border-bottom: 3px solid var(--rojo);
   box-shadow: 0 2px 12px rgba(24, 55, 74, 0.06);
 }
-
 .logo {
-  color: var(--azul);
-  font-size: 30px;
-  font-weight: 800;
-  letter-spacing: 3px;
-  line-height: 1;
+display: flex;
+align-items: center;
+gap: 10px;
+color: var(--azul);
+font-size: 30px;
+font-weight: 800;
+letter-spacing: 3px;
+line-height: 1;
 }
+
+.logo img {
+width: 48px;
+height: 48px;
+object-fit: contain;
+}
+
 
 .navegacion {
   display: flex;
