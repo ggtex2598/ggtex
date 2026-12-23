@@ -614,3 +614,102 @@ object-fit: contain;
    object-fit:contain;
    border-radius:8px;
 }
+
+.modalidades-venta {
+padding: 65px 7%;
+background: var(--fondo-suave);
+text-align: center;
+}
+
+.contenedor-venta {
+max-width: 1100px;
+margin: 0 auto;
+}
+
+.modalidades-venta h2 {
+color: var(--azul);
+font-size: 30px;
+margin-bottom: 12px;
+}
+
+.subtitulo-venta {
+color: var(--texto-suave);
+margin-bottom: 35px;
+}
+
+.opciones-venta {
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 25px;
+}
+
+.tarjeta-venta {
+padding: 35px 25px;
+border-radius: 12px;
+background: white;
+box-shadow: var(--sombra);
+border-top: 5px solid;
+}
+
+.tarjeta-venta h3 {
+font-size: 22px;
+margin-bottom: 15px;
+}
+
+.tarjeta-venta p {
+color: var(--texto-suave);
+line-height: 1.6;
+margin-bottom: 25px;
+}
+
+.mayorista {
+border-color: var(--azul);
+}
+
+.mayorista h3 {
+color: var(--azul);
+}
+
+.minorista {
+border-color: var(--rojo);
+}
+
+.minorista h3 {
+color: var(--rojo);
+}
+
+.boton-venta {
+display: inline-block;
+padding: 12px 24px;
+border-radius: 6px;
+color: white;
+font-weight: 700;
+text-decoration: none;
+transition: background 0.2s;
+}
+
+.mayorista .boton-venta {
+background: var(--azul);
+}
+
+.mayorista .boton-venta:hover {
+background: var(--azul-oscuro);
+}
+
+.minorista .boton-venta {
+background: var(--rojo);
+}
+
+.minorista .boton-venta:hover {
+background: var(--rojo-oscuro);
+}
+
+@media (max-width: 600px) {
+.opciones-venta {
+grid-template-columns: 1fr;
+}
+
+.modalidades-venta {
+padding: 45px 5%;
+}
+}
