@@ -745,16 +745,19 @@ border-radius: 10px;
 margin: 18px 0;
 }
 
-.imagenes-carrusel,
-.imagenes-carrusel img {
+.imagenes-carrusel{
+position:relative;
 width: 100%;
 height: 100%;
+background:#F4F7F9;
 }
 
 .imagenes-carrusel img {
 position: absolute;
 inset: 0;
-object-fit: cover;
+width:100%;
+height:100%;
+object-fit: contain;
 opacity: 0;
 transition: opacity 0.5s ease;
 }
