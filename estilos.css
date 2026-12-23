@@ -734,3 +734,85 @@ display: block;
 margin: 0;
 line-height: 1;
 }
+
+/* Carrusel de imágenes mayorista */
+.carrusel-mayorista {
+position: relative;
+width: 100%;
+height: 230px;
+overflow: hidden;
+border-radius: 10px;
+margin: 18px 0;
+}
+
+.imagenes-carrusel,
+.imagenes-carrusel img {
+width: 100%;
+height: 100%;
+}
+
+.imagenes-carrusel img {
+position: absolute;
+inset: 0;
+object-fit: cover;
+opacity: 0;
+transition: opacity 0.5s ease;
+}
+
+.imagenes-carrusel img.activa {
+opacity: 1;
+}
+
+.flecha-carrusel {
+position: absolute;
+top: 50%;
+transform: translateY(-50%);
+border: none;
+border-radius: 50%;
+background: rgba(255,255,255,0.85);
+color: var(--azul);
+width: 36px;
+height: 36px;
+cursor: pointer;
+font-size: 18px;
+}
+
+.flecha-carrusel.anterior {
+left: 10px;
+}
+
+.flecha-carrusel.siguiente {
+right: 10px;
+}
+
+.indicadores-carrusel {
+position: absolute;
+bottom: 12px;
+left: 0;
+right: 0;
+display: flex;
+justify-content: center;
+gap: 8px;
+}
+
+.indicador {
+width: 9px;
+height: 9px;
+padding: 0;
+border: none;
+border-radius: 50%;
+background: white;
+opacity: 0.6;
+cursor: pointer;
+}
+
+.indicador.activo {
+opacity: 1;
+background: var(--rojo);
+}
+
+@media (max-width: 600px) {
+.carrusel-mayorista {
+height: 190px;
+}
+}
