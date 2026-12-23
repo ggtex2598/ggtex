@@ -422,5 +422,54 @@ Consultar por menor
       filtrarProductos();
     })();
   </script>
+  <script>
+const carrusel = document.querySelector(".carrusel-mayorista");
+
+if (carrusel) {
+const imagenes = carrusel.querySelectorAll(".imagenes-carrusel img");
+const indicadores = carrusel.querySelectorAll(".indicador");
+const anterior = carrusel.querySelector(".anterior");
+const siguiente = carrusel.querySelector(".siguiente");
+
+let actual = 0;
+let temporizador;
+
+function mostrarImagen(indice) {
+actual = (indice + imagenes.length) % imagenes.length;
+
+imagenes.forEach((imagen, i) => {
+imagen.classList.toggle("activa", i === actual);
+indicadores[i].classList.toggle("activo", i === actual);
+});
+}
+
+function reiniciarTemporizador() {
+clearInterval(temporizador);
+temporizador = setInterval(() => {
+mostrarImagen(actual + 1);
+}, 4000);
+}
+
+anterior.addEventListener("click", () => {
+mostrarImagen(actual - 1);
+reiniciarTemporizador();
+});
+
+siguiente.addEventListener("click", () => {
+mostrarImagen(actual + 1);
+reiniciarTemporizador();
+});
+
+indicadores.forEach((indicador, i) => {
+indicador.addEventListener("click", () => {
+mostrarImagen(i);
+reiniciarTemporizador();
+});
+});
+
+mostrarImagen(0);
+reiniciarTemporizador();
+}
+</script>
 </body>
 </html>
