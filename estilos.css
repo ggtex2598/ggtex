@@ -713,3 +713,24 @@ grid-template-columns: 1fr;
 padding: 45px 5%;
 }
 }
+
+/* Marca GGTEX: logo + nombre */
+.marca {
+display: flex;
+align-items: center;
+gap: 14px;
+text-decoration: none;
+}
+
+.imagen-logo {
+height: 48px;
+width: auto;
+max-width: 85px;
+object-fit: contain;
+display: block;
+}
+
+.marca .logo {
+margin: 0;
+line-height: 1;
+}
